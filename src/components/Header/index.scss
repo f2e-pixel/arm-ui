@@ -1,0 +1,32 @@
+.nav-item {
+  padding: 8px 16px;
+  gap: 8px;
+  border-radius: 100px;
+  cursor: pointer;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  
+}
+.nav-white {
+  background-color: var(--bg-secondary);
+  border-radius: 100px;
+  .nav-item {
+    color: #000;
+  }
+  .nav-item-active {
+    background-color: var(--bg-white);
+  }
+}
+.nav-black {
+  background-color: var(--bg-secondary);
+  border-radius: 100px;
+  .nav-item {
+    color: #fff;
+  }
+  .nav-item-active {
+    color: #000;
+    background-color: var(--bg-white);
+  }
+}

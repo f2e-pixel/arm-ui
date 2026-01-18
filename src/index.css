@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "tailwindcss";
+
+/* CSS变量定义 - 用于主题颜色管理 */
+:root {
+  /* 浅色主题颜色 */
+  --bg-primary: #edf0f3;
+  --bg-secondary: #e4e7ea;
+  --bg-white: #ffffff;
+  --bg-card: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --border-color: #e5e5e5;
+  --accent-blue: #3b82f6;
+  --accent-green: #10b981;
+  --accent-gold: #fbbf24;
+  --accent-red: #ef4444;
+}
+
+.dark {
+  /* 深色主题颜色 */
+  --bg-primary: #000000;
+  --bg-secondary: #121212;
+  --bg-white: #ffffff;
+  --bg-card: #1f1f1f;
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0a0;
+  --border-color: #333333;
+  --accent-blue: #3b82f6;
+  --accent-green: #10b981;
+  --accent-gold: #fbbf24;
+  --accent-red: #ef4444;
+}
+
+body {
+  margin: 0;
+  font-family: Borna;
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  background-color: var(--bg-primary);
+  line-height: normal;
+}
+
+#root {
+  min-height: 100vh;
+}
+.flex-cc {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.flex-sb {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.flex-se {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.flex-sa {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.flex-start {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.flex-end {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+
+
+.twb{
+  color: #000000;
+}
+.tgg{
+  color: rgba(0, 0, 0, 0.50);
+}
+.tbw{
+  color: #ffffff;
+}
+.bgb{
+  background-color: var(--bg-secondary);
+}
+.border-1{
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+}
+.dark {
+  .twb {
+    color: #ffffff;
+  }
+  .tgg{
+    color: rgba(255, 255, 255, 0.50);
+  }
+  .tbw {
+    color: #000000;
+  }
+  .bgb{
+    background-color: var(--bg-secondary);
+  }
+  .border-1{
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  }
+}
+
+
+.ant-select{
+  padding: 8px 12px !important;
+  border-radius: 100px !important;
+  width: 140px !important;
+  height: 36px !important;
+  background-color: transparent !important;
+}
+.ant-select-prefix{
+  margin-right: 6px !important;
+}
+
+.filter-input{
+  height: 36px !important;
+  background-color: transparent !important;
+  border-radius: 100px !important;
+  display: inline-flex !important;
+  flex: 1 !important;
+}
+
+
+
+.top-card-item{
+
+  position: relative;
+}
+
+.top-card-inner-bg{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  
+  }
+}
+
+.line-1{
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+.line-2{
+  height: 1px;
+  background-color: rgba(0, 0, 0, 0.06);
+}
+
+
+
+.swiper-slide{
+ 
+  .top-card-item{
+    width: 100% !important;
+  }
+}
